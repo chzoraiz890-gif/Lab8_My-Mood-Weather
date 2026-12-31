@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; text-align: center; margin: 1rem; background: #eef4fb; color: #1c2b3a; }
+.widgets { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.card { background: white; border: 1px solid #cbd8e6; border-radius: 12px; padding: 1rem; width: 270px; }
+.main-emoji { width: 56px; height: 56px; }
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+button { display: flex; align-items: center; gap: 0.4rem; padding: 0.4rem; font: inherit; cursor: pointer; background: white; color: inherit; border: 1px solid #cbd8e6; border-radius: 8px; }
+button img { width: 28px; height: 28px; }
